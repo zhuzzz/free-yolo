@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-28",
-  "total": 6913,
-  "active": 6905,
+  "date": "2026-11-29",
+  "total": 6931,
+  "active": 6923,
   "expired": 8,
   "dated": 0,
   "tier": "B",
   "next_threshold": 10000,
-  "to_next_threshold": 3095,
+  "to_next_threshold": 3077,
   "by_source": {
-    "rss": 6822,
+    "rss": 6840,
     "seed": 64,
     "github": 19
   },
   "by_type": {
     "paper": 3185,
-    "article": 2560,
+    "article": 2578,
     "community": 782,
     "newsletter": 160,
     "video": 145,
